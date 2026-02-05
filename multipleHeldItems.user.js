@@ -737,13 +737,19 @@ function runPatches() {
 // Loader
 function loadScript(scriptName, initFunction, priorityFunction) {
     function reportScriptError(scriptName, error) {
+        const details =
+            error?.stack ||
+            error?.message ||
+            error?.toString?.() ||
+            String(error);
         console.error(
             `Error while initializing '${scriptName}' userscript:\n${error}`,
         );
+        console.error(details);
         Notifier.notify({
             type: NotificationConstants.NotificationOption.warning,
             title: scriptName,
-            message: `The '${scriptName}' userscript crashed while loading. Check for updates or disable the script, then restart the game.\n\nReport script issues to the script developer, not to the Pokéclicker team.`,
+            message: `The '${scriptName}' userscript crashed while loading. Check for updates or disable the script, then restart the game.\n\nReport script issues to the script developer, not to the Pokéclicker team.\n\n${details}`,
             timeout: GameConstants.DAY,
         });
     }

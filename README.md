@@ -16,6 +16,9 @@ A collection of user scripts that extend and automate features in [Pokéclicker]
 - **Shared EVs** — Shares Effort Points (EVs) across all Pokémon with Pokerus (Resistant).
     - Source: [sharedEVs.user.js](sharedEVs.user.js)
     - One-Click Install: https://raw.githubusercontent.com/wizanyx/Pokeclicker-Scripts/master/sharedEVs.user.js
+- **Hatchery Helper Tweaks** — Tweaks hatchery helpers: cost scaling, max helpers, and bonus controls.
+    - Source: [hatcheryHelperTweaks.user.js](hatcheryHelperTweaks.user.js)
+    - One-Click Install: https://raw.githubusercontent.com/wizanyx/Pokeclicker-Scripts/master/hatcheryHelperTweaks.user.js
 
 ## Installation
 
@@ -30,6 +33,7 @@ For the rest. After installing, a **Scripts** card appears in the left column. E
 - **Idle Battle Frontier**: use the controls in the Scripts card.
 - **Multiple Held Items**: manage items in Pokémon stats and Give Held Item modal. Toggle in the Scripts card.
 - **Shared EVs**: toggle in the Scripts card.
+- **Hatchery Helper Tweaks**: configure in the Scripts card.
 
 ## Compatibility
 
